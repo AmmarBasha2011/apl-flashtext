@@ -3,7 +3,7 @@
  "package": "flashtext",
  "version": "1.0.0",
  "title": "مكتبة flashtext للغة APL",
- "description": "مكتبة flashtext للغة APL. كلمات عربية للغة APL تلف حزمة flashtext.",
+ "description": "استخراج الكلمات المفتاحية من النصوص واستبدالها بأسماء عربية: الإضافة من الملفات.",
  "entry": "flashtext_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
